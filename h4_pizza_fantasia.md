@@ -44,7 +44,7 @@
     - Viimeiseksi poistin rivin komennolla DELETE FROM students WHERE name='ALEKSI KAAPO';
     -<img width="688" height="105" alt="Screenshot 2026-11-19 at 16 23 15" src="https://github.com/user-attachments/assets/9be631c0-309d-4f25-a23c-5683307b6c5f" />
     - Tässä lopputulos kun poistin ALEKSIN
-    - <img width="688" height="347" alt="Screenshot 2026-11-19 at 16 12 37" src="https://github.com/user-attachments/assets/43c9e25f-918d-4b7a-8510-425d58b8ff36" />
+    -<img width="688" height="347" alt="Screenshot 2026-11-19 at 16 12 37" src="https://github.com/user-attachments/assets/43c9e25f-918d-4b7a-8510-425d58b8ff36" />
 
     H4 B) Automatisoi postgresql
 
@@ -55,7 +55,7 @@
     - Terminologiaa kuvan sisällöstä - apt = asentaa postgresql paketin, python3-psycog2 = Python kirjasto jonka Ansiblen postgresql moduulit tarvitsee, acl = Tarvitaan jotta ansible toimii toisena käyttäjänä (postgres)
     -  Terminologia jatkoa - postgresql_db = tekee saman kuin createuser eli luo tietokantakäyttäjän vain jos sitä ei ole, become_user: postgres= vastaa komennon sudo -u postgres osaa. Tietokannan ja käyttäjän nimi on sama kuin Linux-tunnuksesi joten tunnistautuminen onnistuu ilman salasanaa.
     - Seuraavaksi lisäsin site.ymliin roolin postgresql
-    - <img width="470" height="147" alt="Screenshot 2026-11-22 at 14 50 41" src="https://github.com/user-attachments/assets/7fcd904f-c5d0-40e9-a00d-c846bb501f50" />
+    -<img width="470" height="147" alt="Screenshot 2026-11-22 at 14 50 41" src="https://github.com/user-attachments/assets/7fcd904f-c5d0-40e9-a00d-c846bb501f50" />
     - roolit joissa # merkki tarkoittaa että ne ovat poissa
     - Sitten ajoin ansible playbookin
     -<img width="867" height="187" alt="Screenshot 2026-11-22 at 14 55 21" src="https://github.com/user-attachments/assets/81b64e7b-d744-43cd-b1e3-436323ea388d" />
@@ -71,7 +71,7 @@
     - Testasin aluksi http://localhost'illa että sivu toimii kuin pitää
     - Katsoin myös ls -l /etc/nginx/sites-enabled että listassa on linkki publicsite
     - Rikkomisen aika. Käytin komentoa sudo rm /etc/nginx/sites-enabled/publicsite -> sudo systemctl restart nginx -> curl http:// localhost
-    - <img width="888" height="110" alt="Screenshot 2026-11-22 at 15 27 23" src="https://github.com/user-attachments/assets/cef69095-a991-4a74-b0e0-7606ccf9f215" />
+    -<img width="888" height="110" alt="Screenshot 2026-11-22 at 15 27 23" src="https://github.com/user-attachments/assets/cef69095-a991-4a74-b0e0-7606ccf9f215" />
     - rm poisti vain linkin eikä alkuperäistä asetustiedostoa sites-available kansiosta. Koska oletussivun linkki on poistettu, mikään sivusto ei enään kuuntele porttia 80
     - Sitten korjauksen aika. Käytin komentoa ansible-playbook site.yml ja curlasin localhostin
     -<img width="888" height="663" alt="Screenshot 2026-11-22 at 15 33 27" src="https://github.com/user-attachments/assets/e194b945-3205-48e0-8668-8fe2a8a8274e" />
@@ -80,10 +80,10 @@
     H4 D) Osoita että tilasi on idempotentti
     - Käytin kuvissa aikaisemman tehtävän kuvakaappauksia materiaalina
     - Ensimmäisellä ajolla kun jotain puuttui tai oli rikki, Ansible näytti changed, elikkä Ansible korjasi tämän tilan
-    - <img width="888" height="240" alt="Screenshot 2026-11-22 at 15 40 08" src="https://github.com/user-attachments/assets/b52a96fa-aa5d-41c2-899f-2db9837a8b35" />
+    -<img width="888" height="240" alt="Screenshot 2026-11-22 at 15 40 08" src="https://github.com/user-attachments/assets/b52a96fa-aa5d-41c2-899f-2db9837a8b35" />
     - Toisella ajolla pitää lukea changed 0, silloin kone oli oikeassa tilassa joten ansible ei tehnyt tässä mitään.
-    - <img width="472" height="315" alt="Screenshot 2026-11-22 at 15 42 17" src="https://github.com/user-attachments/assets/b4509318-1d54-450b-b0ca-e9c55d022763" />
-    -  <img width="892" height="41" alt="Screenshot 2026-11-22 at 15 58 13" src="https://github.com/user-attachments/assets/ab81cfd1-51dc-415e-89fc-23d675ad6afd" />
+    -<img width="472" height="315" alt="Screenshot 2026-11-22 at 15 42 17" src="https://github.com/user-attachments/assets/b4509318-1d54-450b-b0ca-e9c55d022763" />
+    -<img width="892" height="41" alt="Screenshot 2026-11-22 at 15 58 13" src="https://github.com/user-attachments/assets/ab81cfd1-51dc-415e-89fc-23d675ad6afd" />
     - Changed 0 on idempotentin todiste.
     -  Yhteenveto = Jokainen Ansible tehtävä tarkistaa ensin nykyisen tilan eli onko paketti asennettu, onko tiedoston sisältö sama, ja onko linkki olemassa. Se toimii vain jos tila poikkeaa halutusta.
     Siksi roolin voi ajaa turvallisesti uudestaan, eikä se asenna esimerkiksi paketteja tai käynnistä palvelua turhaan.
