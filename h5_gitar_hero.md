@@ -31,11 +31,13 @@ https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F
 
 - Lähettää viimeisimmät muutokset etäpalvelimelle, jotta muut voivat ottaa ne omille koneilleen (GeekGeek)
 
+
 A) Tee uusi repositio, lisää lisenssit ja nimessä sekä nimessä tulee olla sunshine
 - Klikkasin + nimesin repoksi sunsihe
 - Descriptioniin kirjoitin Sunshine for server management course
 - Klikkasin repon julkiseksi ja painoin General Public Licensen.
 - <img width="686" height="679" alt="Screenshot 2026-12-07 at 16 27 29" src="https://github.com/user-attachments/assets/223c74d0-81b4-4e06-8759-a99ac61cf26f" />
+
 
 
 B) Dolly.
@@ -53,6 +55,10 @@ B) Dolly.
 - sitten git commit -m ja kirjoitin sen taakse change. Tällä tallennetaan valitut muutokset pysyvästi historiaan
 - viimeiseksi git push jolla muutokset työnnetään githubiin.
 - <img width="730" height="618" alt="Screenshot 2026-12-07 at 16 37 22" src="https://github.com/user-attachments/assets/7de2640a-5b71-487a-b50e-c53220022466" />
+-<img width="413" height="212" alt="Screenshot 2026-12-07 at 17 22 00" src="https://github.com/user-attachments/assets/cc1f1872-f140-4733-95b0-611f415d7ab3" />
+
+
+
 
 C) Doh! Tee tyhmä muutos
 
@@ -63,6 +69,8 @@ C) Doh! Tee tyhmä muutos
 -<img width="469" height="45" alt="Screenshot 2026-12-07 at 16 48 20" src="https://github.com/user-attachments/assets/cfffa36d-13a3-4175-85b1-0678a4012f75" />
 - komento palauttaa repon työkansion ja staging alueen viimeisimpään tilaan. Kaikki sen jälkeiset muutokset häviävät.
 
+
+
 D) Tukki.
 
 - Piti katsoa minkälaisia muutoksia on tehty. Komennolla git status näkee hyvin gitin statuksen.
@@ -72,6 +80,8 @@ D) Tukki.
 - Ylin muutos tehty omalla koneelle ja puskettu githubiin komennolla git push
 - Author tulee asetuksista jossa on minun tiedot.
 - Head -> main osoittaa missä kohtaa historiaa olet.
+
+
 
 E) Gitanbile
 
@@ -87,8 +97,7 @@ E) Gitanbile
 
 
 Lähteet:
--
-- Karvinen, T. Palvelinten hallinta -kurssin tehtävänanto. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/. Luettu 7.12.2026
+- Karvinen, T. Palvelinten hallinta -kurssin tehtävänanto. Luettavissa: https://terokarvinen.com/palvelinten-hallinta/https://terokarvinen.com/palvelinten-hallinta/. Luettu 7.12.2026
 - Git-dokumentaatio. s.a Luettavissa. https://git-scm.com/docs. Luettu 7.12.2026
 - Git teemainen oppitunti Karvisen järjestämänä.
 - Git. s.a. luettavissa: https://git-scm.com/book/ms/v2/Appendix-C:-Git-Commands-Basic-Snapshotting. Luettu 7.12.2026
